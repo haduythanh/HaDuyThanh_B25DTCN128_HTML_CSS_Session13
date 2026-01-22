@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #ffffff;
+    display: flex;
+    width: 100%;
+    justify-content:space-between;
+    align-items: center;
+    padding: 30px 20px;
+    gap:40px;
+}
+.header img {
+    height: 40px;
+}
+.header-left {
+}
+.nav-link {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.link {
+    text-decoration: none;
+    color: black;
+}
+.bth-start {
+    background-color: #f9fafb;
+    color: blue;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+.header-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.avt {
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+}
+.name {
+}
+.main {
+    min-height: 250px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    line-height: 2;
+    align-items: center;
+    color: #ffffff;
+    background-color: #5a57eb;
+    flex-wrap: wrap;
+}
+.footer {
+    padding: 30px 0 30px 30px;
+    background-color: #fff;
+    border: 1px solid #eaebef;
+}
+.nav-status {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.link-a {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #5a57eb;
+    color:white;
+    text-decoration: none;
+}
+.link-b {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    color: black;
+    text-decoration: none;
+    border: 1px solid #eaebef;
+}
+
+
+@media screen and (max-width: 480px) {
+    .header {
+        flex-direction: column;                
+        padding: 30px 20px;
+        gap: 30px; 
+    }
+
+    .header-center, .nav-link {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;   
+        gap: 15px; 
+    }
+
+    .header-right {
+        flex-direction: column; 
+        align-items: center;
+        gap: 10px;
+    }
+
+    .main {
+        padding: 60px 20px;
+        text-align: center;
+    }
+    .link-a, .link-b {
+        width: calc(100% - 20px);
+        text-align: center;
+    }
+}

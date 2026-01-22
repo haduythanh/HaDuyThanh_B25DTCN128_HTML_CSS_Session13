@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.allkhoahoc {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+.header1, 
+.header2, 
+.header3 {
+    background: white;
+    width: 320px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.img1, 
+.img2, 
+.img3 {
+    position: relative; 
+    width: 100%;
+}
+
+.img1 img, 
+.img2 img, 
+.img3 img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.img1 button, 
+.img2 button, 
+.img3 button {
+    position: absolute;
+    top: 10px;
+    left: 10px; 
+    border: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.study { 
+    background-color: #4f4fec; 
+}
+.study2 { 
+    background-color: #28a745; 
+}
+.study3 { 
+    background-color: #f39c12; 
+}
+
+.body1 span, 
+.body2 span, 
+.body3 span {
+    font-weight: 700;
+    font-size: 18px;
+    display: block;
+}
+
+.allrange1, 
+.allrange2, 
+.allrange3 {
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.range1, 
+.range2, 
+.range3, 
+.nfoot1, 
+.nfoot2, 
+.nfoot3 {
+    display: flex;
+    justify-content: space-between; 
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+
+.footer1, 
+.footer2, 
+.footer3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto; 
+}
+
+.footer1 button, 
+.footer3 button {
+    flex: 1; 
+    background-color: #4f4fec;
+    color: white;
+    border: none;
+    height: 40px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.footer2 button {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #4f4fec;
+    color: #4f4fec;
+    height: 40px;
+    border-radius: 6px;
+    font-weight: 600;
+}
